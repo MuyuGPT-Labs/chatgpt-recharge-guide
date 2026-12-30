@@ -2,6 +2,11 @@
 
 想继续使用原来的聊天记录，先确认商品写的是**给本人账号开通**。需要在程序里调用模型，先查 API 账单。已经付过钱，先找原订单，避免重复扣款。
 
+| 按问题找文章 | 读完能做什么 |
+| --- | --- |
+| [选购 · Plus 和 Pro 怎么选？用一周的 Codex 任务估算](./plus-pro-codex.md) | 把无法升级解决的 API 余额、网络故障排除在升级成本之外。 |
+| [排查 · Apple 续费失败后改用网页，为什么又扣了一笔？](./apple-web-double-billing.md) | 按服务期对齐两张收据，分清原渠道补扣与重复订阅。 |
+
 [选付款渠道](#channel) · [MuyuGPT 下单与查单](#muyu) · [仍显示 Free](#free) · [重复扣款](#double) · [费用计算](#budget) · [售后模板](#support)
 
 > 本指南由第三方服务商 MuyuGPT 维护。下文的商户流程只适用于 MuyuGPT 订单。通过 OpenAI、Apple 或 Google 购买的用户，请在原渠道管理订阅。
@@ -99,3 +104,9 @@ Plus 会员费不包含 API 用量。给开发程序配置预算时，先看 [AP
 ---
 
 **维护与利益披露**　[MuyuGPT Labs](https://github.com/MuyuGPT-Labs) 由第三方服务商 MuyuGPT 维护，与 OpenAI 无官方隶属关系。需要核对本商户订单或交付说明时，请前往 [MuyuGPT 官网](https://muyugpt.com/)。其他渠道的订单请联系原收款方。
+
+---
+
+[返回 MuyuGPT Labs 四款产品目录](https://github.com/MuyuGPT-Labs) · [反馈文档错误](https://github.com/MuyuGPT-Labs/chatgpt-recharge-guide/issues)
+
+核对日期 2026-12-30。套餐、适用地区及计费规则会变动，请以原服务商最新说明和本人账号显示为准。
